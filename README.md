@@ -9,15 +9,14 @@ Fecha: diciembre de 2026
 
 Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
-
 
 
 ## Planteamiento
 
 
 En su libro *El software toma el mando*, Lev Manovich estudia la softwarización de los medios, proceso mediante el cual los medios tradicionales son simulados en entornos digitales no solo como meras copias de lo analógico, sino aplicándoles nuevas capas de significación y uso, para crear nuevos medios con nuevas propiedades que el medio "original" nunca tuvo.  
-Así, dentro del metamedio ordenador, como lo definió Alan Kay (1977)
+Así, dentro del metamedio ordenador, como lo definió Alan Kay (1977), conviven todos estos medios, donde pueden fusionarse unos con otros, así como también sus lenguajes y técnicas, para crear medios híbridos completamente nuevos.
+En esta nueva fase de hibridación, que comienza a finales de los setenta después de una primera fase de invención en el desarrollo del metamedio ordenador (Manovich, 2013, Cap. 3),  los nuevos medios no se yuxtaponen simplemente unos al lado de otros (lo que se conoce como multimedia) sino que funcionan como una unidad fusionada, creando una nueva especie. 
 
 
 ## Re-descubriendo la hibridacion: Caso 1
