@@ -1,4 +1,4 @@
-# PEC3: Visionando el futuro con las gafas de Manovich 
+# Estudiando la hibridación en Her Story y Global Ski Atlas 
 
 ### Recurso de aprendizaje de Cultura Digital 
 
