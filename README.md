@@ -16,7 +16,8 @@ Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 ## Planteamiento
 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+En su libro *El software toma el mando*, Lev Manovich estudia la softwarización de los medios, proceso mediante el cual los medios tradicionales son simulados en entornos digitales no solo como meras copias de lo analógico, sino aplicándoles nuevas capas de significación y uso, para crear nuevos medios con nuevas propiedades que el medio "original" nunca tuvo.  
+Así, dentro del metamedio ordenador, como lo definió Alan Kay (1977)
 
 
 ## Re-descubriendo la hibridacion: Caso 1
