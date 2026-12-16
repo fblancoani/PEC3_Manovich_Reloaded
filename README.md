@@ -1,12 +1,13 @@
 # Estudiando la hibridación en 'Her Story' y 'Global Ski Atlas' 
 
-### Recurso de aprendizaje de Cultura Digital 
+### PEC 3. Visionando el futuro con las gafas de Manovich: redescubriendo la hibridación
 
 
 Autor: Fernando Blanco Aniorte
 
-
 Fecha: diciembre de 2026
+
+Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 
 ![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
