@@ -1,12 +1,12 @@
-# Estudiando la hibridación en Her Story y Global Ski Atlas 
+# Estudiando la hibridación en 'Her Story' y 'Global Ski Atlas' 
 
 ### Recurso de aprendizaje de Cultura Digital 
 
 
-Autor: 
+Autor: Fernando Blanco Aniorte
 
 
-Fecha: 
+Fecha: diciembre de 2026
 
 ![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
