@@ -22,6 +22,8 @@ Para estudiar este fenómeno he escogido dos casos. El primero se trata del Vide
 
 ## Re-descubriendo la hibridacion: Her Story
 
+![Interfaz en Her Story](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832)
+
 Uno de los creadores de videojuegos que más destacan en la actualidad por sus experimentos narrativos es, sin duda, Sam Barlow. Con Her Story (2015) inauguró su etapa como desarrollador independiente y dio comienzo a una trayectoria autoral en la que la hibridación de medios se ha convertido en el rasgo distintivo de todos los títulos que ha publicado desde entonces.
 
 En este juego de misterio, el jugador debe investigar la desaparición de un hombre a través de una base de datos policial que alberga cientos de fragmentos de vídeo correspondientes a distintos interrogatorios. A diferencia de la mayoría de las producciones interactivas, estas secuencias no están generadas por CGI, sino grabadas en imagen real e interpretadas íntegramente por la actriz Viva Seifert en el papel de la sospechosa. Barlow recurre así a un lenguaje audiovisual propio del cine para construir el grueso del contenido de la obra. Sin embargo, renuncia a la técnica del montaje lineal característica de la narrativa cinematográfica tradicional y, en su lugar, pone todos los clips a disposición del usuario de forma simultánea, accesibles únicamente mediante un motor de búsqueda.
