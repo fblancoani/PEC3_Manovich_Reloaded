@@ -30,7 +30,7 @@ En este juego de misterio, el jugador debe investigar la desaparición de un hom
 
 Es precisamente en este punto donde asistimos a una clara hibridación de medios. La mecánica de Her Story logra que confluyan lenguajes previos y diferenciados, los cuales intercambian propiedades e interactúan a los niveles más profundos (Manovich, 2013, Cap. 3). El sistema impone una restricción fundamental: la base de datos limita los resultados mostrados a un máximo de cinco vídeos por consulta, los cuales dependen exclusivamente de las palabras clave introducidas por el jugador. De este modo, la trama se reconstruye de forma fragmentaria y progresiva, a medida que cada usuario explora los archivos en el orden que considera más oportuno.
 
-![La actriz Viva Seifert interpreta a una sospechosa](https://store.steampowered.com/app/368370/Her_Story/?l=spanish)
+![La actriz Viva Seifert interpreta a una sospechosa](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg?t=1684962832)
 
 Observamos, por tanto, cómo el lenguaje cinematográfico se hibrida con la lógica de las bases de datos para alumbrar una experiencia lúdica y narrativa novedosa, en la que la historia avanza al ritmo de la capacidad deductiva del jugador. Una palabra pronunciada al pasar, una contradicción o un sutil gesto de la actriz pueden convertirse en el detonante que lleve al usuario a realizar una nueva búsqueda y visionar otro fragmento, guiado siempre por sus propias hipótesis.
 
