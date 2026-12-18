@@ -111,7 +111,10 @@ Se ha utilizado la IA de Gemini para la búsqueda de información sobre los caso
 
 ## Referencias y Bibliografía
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
+* *Steam* (2026). Disponible en: https://store.steampowered.com/app/368370/Her_Story/?l=spanish (Consultado: diciembre de 2026)
+* *Global Ski Atlas* Disponible en: https://globalskiatlas.com/ (Consultado: diciembre de 2026)
+* *Wikipedia* (2026) Disponible en: https://es.wikipedia.org/wiki/Sam_Barlow_(dise%C3%B1ador_de_videojuegos) (Consultado: diciembre de 2026)
 
 
 ----
