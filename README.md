@@ -104,7 +104,7 @@ Así, quien accede a la plataforma puede seleccionar la pista de su interés, co
 
 ## Reflexión final sobre ambos casos
 
-Como conclusión final, destacar que tanto *Her Story* como *Global Ski Atlas* son ejemplos del alcance de la hibridación de medios estudiada por Lev Manovich. Aunque pertenecen a ámbitos muy distintos —la narrativa de investigación policial interactiva, por un lado, y la cartografía real jugable, por el otro—, ambos proyectos tienen una base que comparten: no solo trasladan medios preexistentes al entorno digital, sino que también fusionan sus lenguajes y técnicas fundamentales para crear experiencias nuevas.
+Como conclusión final, cabría destacar que tanto *Her Story* como *Global Ski Atlas* son ejemplos del alcance de la hibridación de medios estudiada por Lev Manovich. Aunque pertenecen a ámbitos muy distintos —la narrativa de investigación policial interactiva, por un lado, y la cartografía real jugable, por el otro—, ambos proyectos tienen una base que comparten: no solo trasladan medios preexistentes al entorno digital, sino que también fusionan sus lenguajes y técnicas fundamentales para crear experiencias nuevas.
 
 Ya sea combinando la imagen real cinematográfica con la estructura de una base de datos, o fusionando la cartografía digital con el modelado 3D y las mecánicas de videojuego, estos proyectos nos muestran que la remezclabilidad profunda (*deep remixability*) analizada por Manovich aparece en muchos de los nuevos medios. El resultado no es simplemente una suma de sus partes, sino que amplía los horizontes de los medios en el mundo digital.
 
