@@ -58,7 +58,7 @@ Como señala Manovich, los medios híbridos no implican necesariamente una recon
 
 ### Enlace
 
-[Enlace](https://store.steampowered.com/app/368370/Her_Story/?l=spanish) a la página web de Steam del videojuego.
+[*Her Story*](https://store.steampowered.com/app/368370/Her_Story/?l=spanish) en Steam.
 
 
 
