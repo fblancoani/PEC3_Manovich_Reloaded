@@ -1,4 +1,4 @@
-# Estudiando la hibridación en 'Her Story' y 'Global Ski Atlas' 
+# Estudiando la hibridación en *Her Story* y *Global Ski Atlas*
 
 ### PEC 3. Visionando el futuro con las gafas de Manovich: redescubriendo la hibridación
 
@@ -91,6 +91,9 @@ Sin embargo, la hibridación de esta web alcanza su punto más interesante en la
 ### Conclusiones
 
 Así, quien accede a la plataforma puede seleccionar la pista de su interés, consultar información sobre la misma y activar un modo de juego que adopta con fidelidad el lenguaje de los videojuegos: avanzar por el trazado elegido, acelerar en las bajadas, ejecutar giros en el aire, subir en telesilla o incluso sufrir una caída al chocar contra un árbol. En definitiva, *Global Ski Atlas* no solo sirve para la consulta de datos geográficos sobre pistas de esquí, sino que combina este lenguaje con el modelado 3D y las mecánicas de los videojuegos, dando forma a un producto híbrido que responde a la perfección a los planteamientos de Manovich.
+
+### Enlace
+[Mapa](https://globalskiatlas.com/mainmap.html) principal en *Global Ski Atlas*.
 
 
 
