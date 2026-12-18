@@ -56,6 +56,10 @@ Toda esta investigación, además, se enmarca en la pantalla dentro de la simula
 
 Como señala Manovich, los medios híbridos no implican necesariamente una reconfiguración radical de los lenguajes mediáticos existentes; su objetivo global consiste en representar el mundo o nuestra experiencia de una manera novedosa, combinando y reconfigurando las formas de representación que ya conocemos (Manovich, 2013, Cap. 3). *Her Story* cumple a la perfección con este cometido: nos sitúa en la piel de un detective que explora clips de vídeo aislados, grabados en imagen real —lo que aporta verosimilitud al relato—, mientras interactúa con un sistema operativo de estética antigua que lo convierte en partícipe, en primera persona, de una absorbente trama de misterio.
 
+### Enlace
+
+[Enlace](https://store.steampowered.com/app/368370/Her_Story/?l=spanish) a la página web de Steam del videojuego.
+
 
 
 ## Simulaciones virtuales de esquí en *Global Ski Atlas*
