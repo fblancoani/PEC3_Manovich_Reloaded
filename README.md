@@ -91,7 +91,7 @@ Por un lado, la cartografía digital se une a los gráficos 3D para generar maqu
 Sin embargo, la hibridación de esta web alcanza su punto más interesante en la fusión entre la cartografía y el lenguaje del videojuego. Los mismos datos geográficos que sirven para modelar el relieve de la montaña o clasificar la dificultad de las pistas se reutilizan aquí para construir un espacio jugable dentro de un escenario simulado con datos cartográficos reales. Estamos ante un claro ejemplo de la remezclabilidad profunda (*deep remixability*) analizada por Manovich (2013, Cap. 5): no se trata únicamente de unir contenidos procedentes de distintos medios, sino de fusionar sus técnicas fundamentales y sus formas propias de representación y expresión.
 
 ![Captura de la opción jugable](assets/esquienaspen.PNG)
-*La web se convierte en un videojuego en el que podrás esquiar sobre el terreno real de una montaña de tu elección. Captura de [Global Ski Atlas](https://globalskiatlas.com/playable/play.html?world=aspen_mountain_united_states_of_america&gear=ski).*
+*La web se convierte en un videojuego en el que podremos esquiar sobre el terreno real de una montaña de nuestra elección. Captura de [Global Ski Atlas](https://globalskiatlas.com/playable/play.html?world=aspen_mountain_united_states_of_america&gear=ski).*
 
 ### Conclusiones
 
