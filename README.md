@@ -13,7 +13,7 @@ Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 ## Índice
 - [Planteamiento](#planteamiento)
 - [La hibridación en *Her Story*](#la-hibridación-en-her-story)
-- [Simulaciones virtuales de esquí en *Global Ski Atlas*](#simulaciones-virtuales-de-esquí-en-Global Ski Atlas)
+- [Simulaciones virtuales de esquí en *Global Ski Atlas*](#simulaciones-virtuales-de-esquí-en-Global-Ski-Atlas)
 - [Reflexión final sobre ambos casos](#reflexión-final-sobre-ambos-casos)
 - [Declaración de uso de la IA](#declaración-de-uso-de-la-ia)
 - [Referencias y bibliografía](#referencias-y-bibliografia)
