@@ -67,11 +67,13 @@ Al igual que ocurría con *Aspen Movie Map*, *Global Ski Atlas* permite viajar d
 
 Por un lado, la cartografía digital se une a los gráficos 3D para generar maquetas virtuales de montañas que albergan cada pista de esquí, ofreciendo una representación fiel del terreno que puede analizarse desde la comodidad del ordenador. Por otro lado, la plataforma integra capas de información geográfica, permitiendo consultar aspectos como el nivel de dificultad de cada descenso o el tiempo estimado de trayecto en coche hasta la estación.
 
+![Datos geográficos](assets/dioramaaspen.PNG)
 
 ### La simulación del lenguaje del videojuego 
 
 Sin embargo, la hibridación de esta web alcanza su punto más interesante en la fusión entre la cartografía y el lenguaje del videojuego. Los mismos datos geográficos que sirven para modelar el relieve de la montaña o clasificar la dificultad de las pistas se reutilizan aquí para construir un espacio jugable dentro de un escenario simulado con datos cartográficos reales. Estamos ante un claro ejemplo de la remezclabilidad profunda (*deep remixability*) analizada por Manovich (2013, Cap. 5): no se trata únicamente de unir contenidos procedentes de distintos medios, sino de fusionar sus técnicas fundamentales y sus formas propias de representación y expresión.
 
+![Datos geográficos](assets/esquienaspen.PNG)
 
 ### Conclusiones
 
