@@ -7,7 +7,9 @@ Autor: Fernando Blanco Aniorte
 
 Fecha: diciembre de 2026
 
-Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
+Cultura Digital
+Grado en Multimedia
+Universitat Oberta de Catalunya
 
 
 
