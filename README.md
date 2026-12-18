@@ -48,6 +48,7 @@ Es precisamente en este punto donde asistimos a una clara hibridación de medios
 Observamos, por tanto, cómo el lenguaje cinematográfico se hibrida con la lógica de las bases de datos para crear una experiencia lúdica y narrativa novedosa, en la que la historia avanza al ritmo de la capacidad deductiva del jugador. Una palabra pronunciada al pasar, una contradicción o un sutil gesto de la actriz pueden convertirse en el motivo que lleve al usuario a realizar una nueva búsqueda y visionar otro fragmento, guiado siempre por sus propias hipótesis.
 
 ![Interfaz en Her Story](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832)
+*La interfaz del videojuego simula un sistema operativo retro. Imagen de [Steam](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832)*
 
 ### Una interfaz de mediados de los noventa
 
