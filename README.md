@@ -11,8 +11,8 @@ Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 
 
 ## Índice
-1. [Planteamiento](##planteamiento)
-2. [La hibridación en *Her Story*](##la-hibridacion-en-her-story)
+1. [Planteamiento](#planteamiento)
+2. [La hibridación en *Her Story*](#la-hibridacion-en-her-story)
 
 
 
