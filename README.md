@@ -112,7 +112,7 @@ Se ha utilizado la IA de Gemini para la búsqueda de información sobre los caso
 ## Referencias y Bibliografía
 
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
-* Adell Español, F. (2024) **Fundamentos y evolución de la multimedia**. [Recurso de aprendizaje textual](https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/es/index.html). 1.ª ed. Barcelona: Universitat Oberta de Catalunya (FUOC).
+* Adell Español, F. (2024) [Fundamentos y evolución de la multimedia](https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/es/index.html). Recurso de aprendizaje textual. 1.ª ed. Barcelona: Universitat Oberta de Catalunya (FUOC).
 * *Steam* (2026). Disponible en: https://store.steampowered.com/app/368370/Her_Story/?l=spanish (Consultado: diciembre de 2026)
 * *Global Ski Atlas* Disponible en: https://globalskiatlas.com/ (Consultado: diciembre de 2026)
 * *Wikipedia* (2026) Disponible en: https://es.wikipedia.org/wiki/Sam_Barlow_(dise%C3%B1ador_de_videojuegos) (Consultado: diciembre de 2026)
