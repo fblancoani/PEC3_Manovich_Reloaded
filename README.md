@@ -39,6 +39,7 @@ Uno de los creadores de videojuegos que más destacan en la actualidad por sus e
 En este juego de misterio, el jugador debe investigar la desaparición de un hombre a través de una base de datos policial que alberga cientos de fragmentos de vídeo correspondientes a distintos interrogatorios. A diferencia de la mayoría de las producciones interactivas, estas secuencias no están generadas por CGI, sino grabadas en imagen real e interpretadas íntegramente por la actriz Viva Seifert en el papel de la sospechosa. Barlow recurre así a un lenguaje audiovisual propio del cine para construir la mayor parte del contenido de la obra. Sin embargo, renuncia a la técnica del montaje lineal característica de la narrativa cinematográfica tradicional y, en su lugar, pone todos los clips a disposición del usuario de forma simultánea, accesibles únicamente mediante un motor de búsqueda.
 
 ![La actriz Viva Seifert interpreta a una sospechosa](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg?t=1684962832)
+*La actriz Viva Seifert interpreta a una sospechosa que deberemos investigar. Imagen de [Steam](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg?t=1684962832)* 
 
 ### Explorando archivos policiales en una base de datos
 
@@ -119,5 +120,7 @@ Se ha utilizado la IA de Gemini para la búsqueda de información sobre los caso
 
 
 ----
-
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/) 
+ 
+**Autor:** Fernando Blanco Aniorte <br>
+**Licencia:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) <br>
+Las imágenes de terceros utilizadas para apoyar el texto conservan su licencia original.
