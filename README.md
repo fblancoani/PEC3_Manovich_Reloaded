@@ -11,8 +11,12 @@ Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 
 
 ## Índice
-1. [Planteamiento](#planteamiento)
-2. [La hibridación en *Her Story*](#la-hibridación-en-her-story)
+- [Planteamiento](#planteamiento)
+- [La hibridación en *Her Story*](#la-hibridación-en-her-story)
+- [Simulaciones virtuales de esquí en *Global Ski Atlas*](#simulaciones-virtuales-de-esquí-en-Global Ski Atlas)
+- [Reflexión final sobre ambos casos](#reflexión-final-sobre-ambos-casos)
+- [Declaración de uso de la IA](#declaración-de-uso-de-la-ia)
+- [Referencias y bibliografía](#referencias-y-bibliografia)
 
 
 
@@ -93,7 +97,12 @@ Como conclusión final, destacar que tanto *Her Story* como *Global Ski Atlas* s
 Ya sea combinando la imagen real cinematográfica con la estructura de una base de datos, o fusionando la cartografía digital con el modelado 3D y las mecánicas de videojuego, estos proyectos nos muestran que la remezclabilidad profunda (*deep remixability*) analizada por Manovich aparece en muchos de los nuevos medios. El resultado no es simplemente una suma de sus partes, sino que amplía los horizontes de los medios en el mundo digital.
 
 
-### Referencias y Bibliografía
+## Declaración de uso de la IA
+
+Se ha utilizado la IA de Gemini para la búsqueda de información sobre los casos de hibridación y para la mejora y corrección sintáctica del texto, así como también como guía en el manejo de Github. 
+
+
+## Referencias y Bibliografía
 
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 
