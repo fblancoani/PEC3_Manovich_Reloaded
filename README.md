@@ -59,6 +59,8 @@ Casi desde sus inicios, *Google Street View* se integró en plataformas como *Go
 
 Este proyecto web funciona como una versión especializada de *Google Earth* orientada a los deportes de invierno. Para ello, recurre a los datos de *OpenStreetMap* —un proyecto colaborativo de alcance mundial de cartografía abierta y gratuita— con el fin de ofrecer información detallada sobre estaciones de esquí. Sin embargo, su propuesta va mucho más allá de la simple consulta: el sistema reconstruye dioramas en 3D de sistemas montañosos reales sobre los que el usuario puede esquiar virtualmente siguiendo el trazado exacto de las pistas que elija.
 
+![Datos geográficos](assets/mapaprincipal.png)
+
 ### Volvemos a Aspen con un nuevo medio híbrido 
 
 Al igual que ocurría con *Aspen Movie Map*, *Global Ski Atlas* permite viajar de nuevo a Aspen —entre otros muchos destinos internacionales—, aunque esta vez con el objetivo de descender por sus laderas. Gracias al empleo de cartografía real, el usuario puede comprobar cómo encarar cada curva, pendiente o desnivel que plantea el terreno auténtico. En este proyecto, la hibridación estudiada por Manovich se manifiesta con claridad en la fusión de lenguajes y técnicas diversas, dando lugar a un medio con nuevas propiedades e interfaces enriquecidas.
