@@ -59,7 +59,7 @@ Casi desde sus inicios, *Google Street View* se integró en plataformas como *Go
 
 Este proyecto web funciona como una versión especializada de *Google Earth* orientada a los deportes de invierno. Para ello, recurre a los datos de *OpenStreetMap* —un proyecto colaborativo de alcance mundial de cartografía abierta y gratuita— con el fin de ofrecer información detallada sobre estaciones de esquí. Sin embargo, su propuesta va mucho más allá de la simple consulta: el sistema reconstruye dioramas en 3D de sistemas montañosos reales sobre los que el usuario puede esquiar virtualmente siguiendo el trazado exacto de las pistas que elija.
 
-![Datos geográficos](assets/mapaprincipal.png)
+![Datos geográficos](assets/mapaprincipal.PNG)
 
 ### Volvemos a Aspen con un nuevo medio híbrido 
 
