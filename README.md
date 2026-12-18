@@ -3,11 +3,11 @@
 ### PEC 3. Visionando el futuro con las gafas de Manovich: redescubriendo la hibridación
 
 
-Autor: Fernando Blanco Aniorte
-
-Fecha: diciembre de 2026
-
-Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
+**Autor:** Fernando Blanco Aniorte
+**Fecha:** diciembre de 2026
+**Asignatura:** Cultura Digital
+**Estudios:** Grado en Multimedia 
+**Universitat Oberta de Catalunya**
 
 
 ## Índice
