@@ -16,7 +16,7 @@ Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 - [Simulaciones virtuales de esquí en *Global Ski Atlas*](#simulaciones-virtuales-de-esquí-en-Global-Ski-Atlas)
 - [Reflexión final sobre ambos casos](#reflexión-final-sobre-ambos-casos)
 - [Declaración de uso de la IA](#declaración-de-uso-de-la-ia)
-- [Referencias y bibliografía](#referencias-y-bibliografia)
+- [Referencias y Bibliografía](#referencias-y-bibliografía)
 
 
 
