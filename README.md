@@ -10,6 +10,11 @@ Fecha: diciembre de 2026
 Estudios: Cultura Digital, Grado en Multimedia, Universitat Oberta de Catalunya
 
 
+## Índice
+1. [Planteamiento](planteamiento)
+2. [La hibridación en *Her Story*](la-hibridacion-en-her-story)
+
+
 
 ## Planteamiento
 
@@ -21,7 +26,7 @@ Para estudiar este fenómeno he escogido dos casos. El primero es el videojuego 
 
 
 
-## La hibridación en *Her Story* (2015)
+## La hibridación en *Her Story*
 
 ### La imagen real como recurso narrativo
 
