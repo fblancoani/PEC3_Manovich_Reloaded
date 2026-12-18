@@ -75,6 +75,7 @@ Casi desde sus inicios, *Google Street View* se integró en plataformas como *Go
 Este proyecto web funciona como una versión especializada de *Google Earth* orientada a los deportes de invierno. Para ello, recurre a los datos de *OpenStreetMap* —un proyecto colaborativo de alcance mundial de cartografía abierta y gratuita— con el fin de ofrecer información detallada sobre estaciones de esquí. Sin embargo, su propuesta va mucho más allá de la simple consulta: el sistema reconstruye dioramas en 3D de sistemas montañosos reales sobre los que el usuario puede esquiar virtualmente siguiendo el trazado exacto de las pistas que elija.
 
 ![Datos geográficos](assets/mapaprincipal.PNG)
+*Global Ski Atlas actúa como una versión de Google Earth especializada en deportes de invierno. Captura de [Global Ski Atlas](https://globalskiatlas.com/mainmap.html)*
 
 ### Volvemos a Aspen con un nuevo medio híbrido 
 
@@ -82,13 +83,15 @@ Al igual que ocurría con *Aspen Movie Map*, *Global Ski Atlas* permite viajar d
 
 Por un lado, la cartografía digital se une a los gráficos 3D para generar maquetas virtuales de montañas que albergan cada pista de esquí, ofreciendo una representación fiel del terreno que puede analizarse desde la comodidad del ordenador. Por otro lado, la plataforma integra capas de información geográfica, permitiendo consultar aspectos como el nivel de dificultad de cada descenso o el tiempo estimado de trayecto en coche hasta la estación.
 
-![Datos geográficos](assets/dioramaaspen.PNG)
+![Diorama de la montaña de Aspen](assets/dioramaaspen.PNG)
+*Ejemplo de diorama creado gracias a la hibridación entre datos cartográficos y modelado 3D. Captura de [Global Ski Atlas](https://globalskiatlas.com/playable/diorama.html?world=aspen_mountain_united_states_of_america)*
 
 ### La simulación del lenguaje del videojuego 
 
 Sin embargo, la hibridación de esta web alcanza su punto más interesante en la fusión entre la cartografía y el lenguaje del videojuego. Los mismos datos geográficos que sirven para modelar el relieve de la montaña o clasificar la dificultad de las pistas se reutilizan aquí para construir un espacio jugable dentro de un escenario simulado con datos cartográficos reales. Estamos ante un claro ejemplo de la remezclabilidad profunda (*deep remixability*) analizada por Manovich (2013, Cap. 5): no se trata únicamente de unir contenidos procedentes de distintos medios, sino de fusionar sus técnicas fundamentales y sus formas propias de representación y expresión.
 
-![Datos geográficos](assets/esquienaspen.PNG)
+![Captura de la opción jugable](assets/esquienaspen.PNG)
+*La web se convierte en un videojuego en el que podrás esquiar sobre el terreno real de una montaña de tu elección. Captura de [Global Ski Atlas](https://globalskiatlas.com/playable/play.html?world=aspen_mountain_united_states_of_america&gear=ski)*
 
 ### Conclusiones
 
